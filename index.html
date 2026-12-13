@@ -90,7 +90,84 @@ details p{margin:8px 0 0;color:var(--mu);animation:in .4s}
 footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 44px}footer a{color:var(--pr)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-top:30px}.hero h1{font-size:38px}.fx{grid-template-columns:1fr;gap:20px}.fx:nth-of-type(even) .tx{order:0}h2{font-size:30px}.fin h2{font-size:32px}}
+
+/* Scrollytelling app tour — all device UI is native HTML/CSS, no screenshot assets */
+.tour{padding:84px 0 96px;background:linear-gradient(180deg,var(--bg),var(--cd))}
+.tour-head{max-width:760px;margin:0 auto 50px;text-align:center}
+.tour-head .eyebrow{color:var(--pr);font-weight:900;letter-spacing:.08em}
+.tour-head h2{margin-top:8px}.tour-head p{color:var(--mu);max-width:620px;margin:14px auto 0}
+.tour-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,.84fr);gap:clamp(34px,7vw,100px);align-items:start;direction:rtl}
+.tour-copy{grid-column:1;grid-row:1}
+.tour-device-col{grid-column:2;grid-row:1}
+.tour-step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:35px 0;border-bottom:1px solid var(--bd)}
+.tour-step:last-child{border-bottom:0}
+.tour-step .step-no{color:var(--pr);font-size:13px;font-weight:900;letter-spacing:.12em}
+.tour-step h3{font-size:clamp(27px,3vw,40px);margin:12px 0}
+.tour-step p{color:var(--mu);font-size:17px;max-width:530px;margin:0}
+.tour-step ul{padding:0 20px 0 0;color:var(--tx);line-height:2;margin:16px 0 0}
+.tour-device-sticky{position:sticky;top:10vh;min-height:80vh;display:grid;place-items:center}
+.tour-device{width:min(100%,360px);padding:11px;border:1px solid #ffffff3a;border-radius:48px;background:#0d1415;box-shadow:0 32px 90px #0008,0 0 0 6px #0002;transition:transform .35s ease}
+.tour-device.active-change{transform:translateY(-5px) scale(.99)}
+.tour-device-inner{height:min(690px,76vh);min-height:550px;border-radius:37px;overflow:hidden;background:#f3f5f4;color:#172528;position:relative;display:flex;flex-direction:column;font-family:Vazirmatn,Tahoma,sans-serif}
+.demo-status{height:30px;padding:4px 18px;display:flex;justify-content:space-between;font-size:11px;font-weight:800;direction:ltr}
+.demo-app-head{display:flex;align-items:center;justify-content:space-between;padding:12px 17px 14px;border-bottom:1px solid #dfe6e4}
+.demo-brand{font-size:15px;font-weight:900;color:#0b6e66;display:flex;gap:7px;align-items:center}
+.demo-brand-mark{width:24px;height:24px;border-radius:8px;background:#0b6e66;color:white;display:grid;place-items:center;font-size:13px}
+.demo-avatar{width:30px;height:30px;border-radius:50%;background:#c9e6de;color:#165349;display:grid;place-items:center;font-weight:900}
+.demo-screen{display:none;flex:1;padding:13px 13px 74px;overflow:hidden;animation:demoIn .35s ease both}
+.demo-screen.is-active{display:block}
+@keyframes demoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.demo-greet{font-size:12px;color:#62757a}
+.demo-name{font-size:18px;font-weight:900;margin:2px 0 12px}
+.demo-pharmacy{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:15px;background:#e5e9e9;font-weight:800;font-size:12px;margin-bottom:12px}
+.demo-card{background:white;border-radius:17px;padding:13px;margin:9px 0;box-shadow:0 4px 14px #18352d0d}
+.demo-card.soft{background:#e8ebeb;box-shadow:none}
+.demo-card-title{font-size:11px;color:#62757a;margin-bottom:6px}
+.demo-value{font-size:23px;font-weight:900;letter-spacing:-.4px}
+.demo-sub{font-size:10px;color:#687b7e;margin-top:3px}
+.demo-next{border-right:4px solid #0b8174}
+.demo-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #edf0ef;font-size:11px}
+.demo-chip{border-radius:99px;background:#d9f2e2;color:#176b45;padding:3px 8px;font-size:9px;white-space:nowrap;font-weight:800}
+.demo-chip.wait{background:#fff0d9;color:#9a5c0c}
+.demo-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.demo-calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:9px;margin:10px 0}
+.demo-calendar span{padding:6px 0;border-radius:9px;background:#fff}
+.demo-calendar .today{background:#0b766c;color:#fff;font-weight:900}
+.demo-calendar .planned{outline:1px dashed #0b766c;color:#0b766c}
+.demo-field{border:1px solid #dce5e2;border-radius:12px;padding:9px 10px;margin:8px 0;background:#fff;font-size:11px;color:#263c36}
+.demo-label{font-size:9px;color:#6b7b7e;margin-bottom:3px}
+.demo-action{background:#0b766c;color:#fff;border-radius:12px;text-align:center;padding:10px;font-size:11px;font-weight:900;margin-top:10px}
+.demo-chart{display:flex;align-items:end;gap:6px;height:135px;margin:15px 0 5px;border-bottom:1px solid #d9e3df}
+.demo-bar{flex:1;border-radius:8px 8px 2px 2px;background:#b8ddd0;position:relative;min-height:12px}
+.demo-bar:nth-child(2n){background:#bdd7ed}.demo-bar:nth-child(3n){background:#d0c4e8}
+.demo-bar i{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font-style:normal;font-size:8px;color:#63777a}
+.demo-bottom-nav{position:absolute;bottom:0;left:0;right:0;height:57px;background:#fff;border-top:1px solid #e3e9e7;display:flex;justify-content:space-around;align-items:center;font-size:9px;color:#617579}
+.demo-bottom-nav b{color:#0b766c}
+.demo-bottom-nav span{display:flex;flex-direction:column;align-items:center;gap:2px}
+.demo-owner-list{padding:9px 0;border-bottom:1px solid #edf0ef;font-size:11px}
+.demo-owner-list strong{display:block;font-size:12px}
+.demo-mark{display:flex;gap:6px;align-items:center}
+.demo-dot{width:9px;height:9px;border-radius:50%;background:#b8ddd0}
+.demo-confirm{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.demo-confirm span{background:#0b766c;color:white;border-radius:11px;padding:9px;text-align:center;font-size:10px;font-weight:800}
+.demo-confirm span+span{background:#e7eded;color:#475c5e}
+@media(max-width:760px){
+ .tour{padding:62px 0}
+ .tour-layout{display:flex;flex-direction:column;gap:0}
+ .tour-device-col{order:0;width:100%;height:420px;z-index:5}
+ .tour-device-sticky{top:0;min-height:420px;height:420px}
+ .tour-device{width:min(78vw,310px);border-radius:40px;padding:8px}
+ .tour-device-inner{height:390px;min-height:390px;border-radius:32px}
+ .demo-screen{padding:9px 10px 60px}
+ .demo-status{height:24px}
+ .demo-app-head{padding:8px 13px}
+ .tour-copy{order:1;width:100%}
+ .tour-step{min-height:58vh;padding:54px 0;justify-content:flex-start}
+ .tour-step h3{font-size:29px}
+ .tour-step p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.tour-device,.demo-screen{animation:none!important;transition:none!important}}
+\n@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-top:30px}.hero h1{font-size:38px}.fx{grid-template-columns:1fr;gap:20px}.fx:nth-of-type(even) .tx{order:0}h2{font-size:30px}.fin h2{font-size:32px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.mq div{animation:none!important}}
 </style>
 </head>
@@ -117,23 +194,49 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 44px}foot
 
 <div class="mq"><div id="mq"></div></div>
 
-<section id="feat"><div class="w">
-<h2 class="rv">از ثبت شیفت تا تسویه‌حساب، <em>همه‌چیز یک‌جا.</em></h2>
-<p class="sub rv d1">اطلاعات شیفت‌ها و پرداخت‌هات رو یک‌جا نگه دار؛ بدون پراکندگی بین پیام‌ها و یادداشت‌ها.</p>
-
-<div class="fx rv"><div class="tx"><h3>شیفت‌هات رو راحت <em>ثبت کن</em></h3><p>تاریخ، ساعت شروع و پایان و مبلغ هر شیفت رو ثبت کن یا متن تلگرام رو بچسبون تا چند شیفت یک‌جا ثبت بشه. شیفت آینده رو هم می‌شه برنامه‌ریزی کرد.</p></div>
-<div class="vis"><div class="fc"><b>این هفته</b><div class="wk" id="wk"><i>ش</i><i>ی</i><i>د</i><i>س</i><i>چ</i><i>پ</i><i>ج</i></div><small style="margin-top:10px">۴ شیفت ثبت‌شده</small></div></div></div>
-
-<div class="fx rv"><div class="tx"><h3>هیچ پرداختی <em>بدون تأیید تو</em> حساب نمی‌شه</h3><p>موسس مبلغ رو ثبت می‌کنه، تو تأیید می‌کنی. فقط بعد از اون از طلبت کم می‌شه. اختلاف حساب، قبل از شروع تموم.</p></div>
-<div class="vis"><div class="fc"><b>موسس ۲٬۶۰۰٬۰۰۰ تومان واریز کرده؟</b><small>برای شیفت‌های ۲۰ و ۲۷ مهر</small><div class="yn"><span>بله، رسید</span><span>هنوز نه</span></div></div></div></div>
-
-<div class="fx rv"><div class="tx"><h3>همیشه از وضعیت حسابت <em>باخبر باش</em></h3><p>کارکرد، دریافتی‌ها و مانده حسابت رو یک‌جا ببین و راحت‌تر تسویه‌هات رو پیگیری کن.</p></div>
-<div class="vis"><div class="fc" id="pgc"><b>تسویه این ماه</b><small>۷۲٪ دریافت شده</small><div class="bar"><u></u></div></div></div></div>
-
-<div class="fx rv"><div class="tx"><h3>گزارش <em>PDF و Excel</em> برای موسس</h3><p>گزارش مرتب با شماره کارت و شبای خودت زیرش. بفرست و منتظر نمون.</p></div>
-<div class="vis"><div class="fc"><b>گزارش کارکرد داروساز</b><small>۱۴۰۵/۰۷/۰۱ تا ۱۴۰۵/۰۷/۳۰</small><div class="row"><span>جمع ساعت</span><b>۹۶</b></div><div class="row"><span>جمع مبلغ</span><b>۱۴٬۰۰۰٬۰۰۰</b></div></div></div></div>
+<section class="tour" id="feat">
+<div class="w">
+<div class="tour-head rv"><div class="eyebrow">فارماشیفت از نزدیک</div><h2>از برنامه‌ریزی شیفت تا <em>تسویهٔ شفاف</em></h2><p>هم‌زمان با مرور هر مرحله، نمای همان بخش از اپ را داخل گوشی ببینید. این پیش‌نمایش تعاملی با داده‌های نمایشی ساخته شده است.</p></div>
+<div class="tour-layout">
+<div class="tour-copy">
+<article class="tour-step" data-demo-step="0"><span class="step-no">مرحلهٔ ۱ · خانهٔ داروساز</span><h3>یک نگاه برای فهمیدن وضعیت ماه</h3><p>شیفت بعدی، کارکرد، دریافتی و ماندهٔ مطالبات را در یک صفحه دنبال کنید.</p><ul><li>درآمد و ساعت کارکرد ماه</li><li>شیفت بعدی و وضعیت تأیید</li><li>ماندهٔ مطالبات به تفکیک داروخانه</li></ul></article>
+<article class="tour-step" data-demo-step="1"><span class="step-no">مرحلهٔ ۲ · تقویم و شیفت‌ها</span><h3>برنامهٔ کاری مرتب و قابل پیگیری</h3><p>شیفت‌های انجام‌شده و برنامه‌ریزی‌شده را کنار هم ببینید و برای کارکرد هر روز جزئیات داشته باشید.</p><ul><li>تقویم شمسی ماهانه</li><li>نمایش شیفت‌های برنامه‌ریزی‌شده</li><li>رنگ جداگانه برای هر داروخانه</li></ul></article>
+<article class="tour-step" data-demo-step="2"><span class="step-no">مرحلهٔ ۳ · ثبت کارکرد</span><h3>شیفت را ثبت کن؛ باقی مسیر روشن است</h3><p>تاریخ، ساعت و داروخانه را وارد کنید یا چند شیفت را یک‌جا پیش‌نمایش بگیرید.</p><ul><li>ثبت تکی یا گروهی</li><li>نمایش مبلغ بر اساس نرخ توافقی</li><li>بازبینی پیش از ثبت نهایی</li></ul></article>
+<article class="tour-step" data-demo-step="3"><span class="step-no">مرحلهٔ ۴ · شفافیت مالی</span><h3>کارکرد و پرداخت را در طول زمان ببین</h3><p>گزارش ماهانه و روند درآمد را بر اساس اطلاعات نمایشی در یک نمای خوانا مرور کنید.</p><ul><li>گزارش کارکرد ماهانه</li><li>نمودار درآمد شش‌ماهه</li><li>تفکیک داروخانه‌ها</li></ul></article>
+<article class="tour-step" data-demo-step="4"><span class="step-no">مرحلهٔ ۵ · پنل مؤسس</span><h3>تأیید کارکرد و پرداخت، دوطرفه</h3><p>مؤسس وضعیت شیفت‌ها و پرداخت‌ها را می‌بیند و داروساز هم درخواست تأیید را در فضای خودش دنبال می‌کند.</p><ul><li>مرور کارکرد اعضای داروخانه</li><li>تأیید یا بررسی موارد در انتظار</li><li>شفافیت وضعیت پرداخت</li></ul></article>
+</div>
+<div class="tour-device-col"><div class="tour-device-sticky"><div class="tour-device" id="tourDevice"><div class="tour-device-inner">
+<div class="demo-status"><span>9:41</span><span>●●●  ▰</span></div>
+<div class="demo-app-head"><div class="demo-brand"><span class="demo-brand-mark">ف</span> فارماشیفت</div><span class="demo-avatar" id="demoAvatar">آ</span></div>
+<div class="demo-screen is-active" data-screen="0">
+<div class="demo-greet">چهارشنبه، ۲۲ آذر ۱۴۰۵</div><div class="demo-name">سلام، دکتر آرمان</div>
+<div class="demo-pharmacy"><span>داروخانهٔ سپید</span><span>⌄</span></div>
+<div class="demo-card demo-next"><div class="demo-card-title">شیفت بعدی</div><div class="demo-value" style="font-size:17px">۱۶:۰۰ تا ۲۲:۰۰</div><div class="demo-sub">۲۳ آذر · ۶ ساعت · برنامه‌ریزی‌شده</div></div>
+<div class="demo-stats"><div class="demo-card soft"><div class="demo-card-title">درآمد این ماه</div><div class="demo-value">۳۲٫۱م</div><div class="demo-sub">تومان</div></div><div class="demo-card soft"><div class="demo-card-title">کارکرد آذر</div><div class="demo-value">۸۴</div><div class="demo-sub">ساعت</div></div></div>
+<div class="demo-card"><div class="demo-card-title">ماندهٔ مطالبات</div><div class="demo-value">۱۷٫۰۷م</div><div class="demo-sub">شامل ماندهٔ انتقالی</div></div>
+</div>
+<div class="demo-screen" data-screen="1">
+<div class="demo-greet">شیفت‌ها</div><div class="demo-name">آذر ۱۴۰۵</div><div class="demo-pharmacy"><span>همهٔ داروخانه‌ها</span><span>⌄</span></div>
+<div class="demo-calendar"><span>ش</span><span>ی</span><span>د</span><span>س</span><span>چ</span><span>پ</span><span>ج</span><span>۱</span><span>۲</span><span>۳</span><span>۴</span><span>۵</span><span>۶</span><span>۷</span><span>۸</span><span>۹</span><span>۱۰</span><span>۱۱</span><span>۱۲</span><span>۱۳</span><span>۱۴</span><span>۱۵</span><span class="planned">۱۶</span><span>۱۷</span><span>۱۸</span><span>۱۹</span><span>۲۰</span><span>۲۱</span><span class="today">۲۲</span><span>۲۳</span><span>۲۴</span><span>۲۵</span><span>۲۶</span><span>۲۷</span><span>۲۸</span></div>
+<div class="demo-card"><div class="demo-card-title">۲۳ آذر · سپید</div><div class="demo-row"><span>شیفت عصر · ۱۶ تا ۲۲</span><span class="demo-chip">برنامه‌ریزی‌شده</span></div></div>
+<div class="demo-card"><div class="demo-card-title">۲۷ آذر · آبان</div><div class="demo-row"><span>شیفت صبح · ۸ تا ۱۶</span><span class="demo-chip wait">در انتظار تأیید</span></div></div>
+</div>
+<div class="demo-screen" data-screen="2">
+<div class="demo-greet">ثبت کارکرد</div><div class="demo-name">ثبت یک شیفت</div>
+<div class="demo-card"><div class="demo-label">داروخانه</div><div class="demo-field">سپید · با مؤسس</div><div class="demo-label">تاریخ</div><div class="demo-field">۲۳ آذر ۱۴۰۵</div><div class="demo-label">ساعت شروع و پایان</div><div class="demo-field">۱۶:۰۰　 تا　۲۲:۰۰</div><div class="demo-label">نرخ ساعتی</div><div class="demo-field">۴۵۰٬۰۰۰ تومان</div><div class="demo-row"><span>مبلغ این شیفت</span><strong>۲٬۷۰۰٬۰۰۰ تومان</strong></div><div class="demo-action">پیش‌نمایش شیفت</div></div>
+<div class="demo-sub" style="text-align:center">پیش‌نمایش پیش از ثبت نهایی</div>
+</div>
+<div class="demo-screen" data-screen="3">
+<div class="demo-greet">گزارش‌ها</div><div class="demo-name">درآمد شش‌ماهه</div><div class="demo-card soft"><div class="demo-card-title">کارکرد تأییدشده · تومان</div><div class="demo-value">۳۴۰٫۲م</div><div class="demo-sub">تیر تا آذر ۱۴۰۵</div><div class="demo-chart"><span class="demo-bar" style="height:46%"><i>تیر</i></span><span class="demo-bar" style="height:62%"><i>مرداد</i></span><span class="demo-bar" style="height:54%"><i>شهریور</i></span><span class="demo-bar" style="height:85%"><i>مهر</i></span><span class="demo-bar" style="height:73%"><i>آبان</i></span><span class="demo-bar" style="height:48%"><i>آذر</i></span></div></div><div class="demo-card"><div class="demo-row"><span>شیفت‌های ثبت‌شده</span><b>۱۹۰</b></div><div class="demo-row"><span>تراکنش‌های داروخانه</span><b>۴۳</b></div><div class="demo-row"><span>ماندهٔ مطالبات</span><b>۱۷٬۰۷۷٬۵۰۰</b></div></div></div>
+<div class="demo-screen" data-screen="4">
+<div class="demo-greet">پنل مؤسس</div><div class="demo-name">داروخانهٔ سپید</div><div class="demo-pharmacy"><span>همکاری‌های فعال · ۳</span><span>آذر ۱۴۰۵</span></div>
+<div class="demo-card"><div class="demo-card-title">اعضای داروخانه</div><div class="demo-owner-list"><strong>دکتر آرمان نیک‌فر</strong><span>۸۴ ساعت · ۱۵ شیفت</span></div><div class="demo-owner-list"><strong>دکتر مهسا کیانی</strong><span>۷۲ ساعت · ۱۳ شیفت</span></div><div class="demo-owner-list"><strong>دکتر نیما راد</strong><span>جایگزین · ۲ شیفت</span></div></div>
+<div class="demo-card"><div class="demo-card-title">نیازمند بررسی</div><div class="demo-row"><span>۲ شیفت برای تأیید</span><span class="demo-chip wait">در انتظار</span></div><div class="demo-row"><span>دریافتی آرمان</span><span class="demo-chip wait">تأیید داروساز</span></div><div class="demo-confirm"><span>بررسی شیفت‌ها</span><span>مشاهدهٔ پرداخت</span></div></div>
+</div>
+<div class="demo-bottom-nav"><span><b>⌂</b>خانه</span><span><b>◷</b>شیفت‌ها</span><span><b>▣</b>مالی</span><span><b>▤</b>گزارش</span></div>
+</div></div></div>
+</div>
 </div></section>
-
 <section style="padding-top:20px"><div class="w">
 <h2 class="rv">امکاناتی برای <em>مدیریت راحت‌تر شیفت‌ها</em></h2>
 <div class="tiles">
@@ -186,5 +289,13 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
 var pg=document.getElementById('pgc');if(pg)io.observe(pg);
 </script>
-</body>
+<script>
+/* Scroll-linked demo phone: every app screen is built from HTML/CSS. */
+(function(){
+ const steps=[...document.querySelectorAll('.tour-step')],screens=[...document.querySelectorAll('.demo-screen')],device=document.getElementById('tourDevice'),avatar=document.getElementById('demoAvatar');
+ if(!steps.length||!screens.length||!device)return;
+ let active=-1;
+ function activate(i){if(i===active||!screens[i])return;active=i;screens.forEach((s,n)=>s.classList.toggle('is-active',n===i));if(avatar)avatar.textContent=i===4?'س':'آ';device.classList.remove('active-change');requestAnimationFrame(()=>device.classList.add('active-change'))}
+ if('IntersectionObserver'in window){const obs=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>Math.abs(a.boundingClientRect.top-innerHeight*.45)-Math.abs(b.boundingClientRect.top-innerHeight*.45));if(visible[0])activate(Number(visible[0].target.dataset.demoStep))},{rootMargin:'-34% 0px -38% 0px',threshold:[0,.15,.4]});steps.forEach(s=>obs.observe(s))}else{window.addEventListener('scroll',()=>{let best=0,dist=Infinity;steps.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top-innerHeight*.42);if(d<dist){dist=d;best=i}});activate(best)},{passive:true})}
+})();</script>\n</body>
 </html>
