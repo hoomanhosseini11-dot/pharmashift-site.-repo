@@ -106,6 +106,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 44px}foot
 .tour-step p{color:var(--mu);font-size:17px;max-width:530px;margin:0}
 .tour-step ul{padding:0 20px 0 0;color:var(--tx);line-height:2;margin:16px 0 0}
 .tour-device-sticky{position:sticky;top:10vh;min-height:80vh;display:grid;place-items:center}
+.tour-device-sticky.is-fixed{position:fixed!important;z-index:30;top:var(--pin-top);left:var(--pin-left);width:var(--pin-width);height:var(--pin-height);min-height:0;place-items:center}
 .tour-device{width:min(100%,360px);padding:11px;border:1px solid #ffffff3a;border-radius:48px;background:#0d1415;box-shadow:0 32px 90px #0008,0 0 0 6px #0002;transition:transform .35s ease}
 .tour-device.active-change{transform:translateY(-5px) scale(.99)}
 .tour-device-inner{height:min(690px,76vh);min-height:550px;border-radius:37px;overflow:hidden;background:#f3f5f4;color:#172528;position:relative;display:flex;flex-direction:column;font-family:Vazirmatn,Tahoma,sans-serif}
@@ -296,6 +297,17 @@ var pg=document.getElementById('pgc');if(pg)io.observe(pg);
  if(!steps.length||!screens.length||!device)return;
  let active=-1;
  function activate(i){if(i===active||!screens[i])return;active=i;screens.forEach((s,n)=>s.classList.toggle('is-active',n===i));if(avatar)avatar.textContent=i===4?'س':'آ';device.classList.remove('active-change');requestAnimationFrame(()=>device.classList.add('active-change'))}
+ const layout=document.querySelector('.tour-layout'),column=document.querySelector('.tour-device-col'),shell=document.querySelector('.tour-device-sticky');
+ function syncPhone(){
+  if(!layout||!column||!shell)return;
+  const box=layout.getBoundingClientRect(),col=column.getBoundingClientRect(),mobile=window.matchMedia('(max-width:760px)').matches;
+  const top=mobile?62:window.innerHeight*.10,height=mobile?380:Math.min(window.innerHeight*.8,760);
+  const pin=box.top<top&&box.bottom>top+height;
+  if(pin){shell.classList.add('is-fixed');shell.style.setProperty('--pin-top',top+'px');shell.style.setProperty('--pin-left',col.left+'px');shell.style.setProperty('--pin-width',col.width+'px');shell.style.setProperty('--pin-height',Math.min(height,box.bottom-top)+'px')}
+  else{shell.classList.remove('is-fixed');shell.style.removeProperty('--pin-top');shell.style.removeProperty('--pin-left');shell.style.removeProperty('--pin-width');shell.style.removeProperty('--pin-height')}
+ }
+ let syncQueued=false;function queuePhoneSync(){if(syncQueued)return;syncQueued=true;requestAnimationFrame(()=>{syncQueued=false;syncPhone()})}
+ window.addEventListener('scroll',queuePhoneSync,{passive:true});window.addEventListener('resize',queuePhoneSync,{passive:true});syncPhone();
  if('IntersectionObserver'in window){const obs=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>Math.abs(a.boundingClientRect.top-innerHeight*.45)-Math.abs(b.boundingClientRect.top-innerHeight*.45));if(visible[0])activate(Number(visible[0].target.dataset.demoStep))},{rootMargin:'-34% 0px -38% 0px',threshold:[0,.15,.4]});steps.forEach(s=>obs.observe(s))}else{window.addEventListener('scroll',()=>{let best=0,dist=Infinity;steps.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top-innerHeight*.42);if(d<dist){dist=d;best=i}});activate(best)},{passive:true})}
 })();</script>\n</body>
 </html>
