@@ -168,7 +168,43 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 44px}foot
  .tour-step p{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.tour-device,.demo-screen{animation:none!important;transition:none!important}}
-\n@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-top:30px}.hero h1{font-size:38px}.fx{grid-template-columns:1fr;gap:20px}.fx:nth-of-type(even) .tx{order:0}h2{font-size:30px}.fin h2{font-size:32px}}
+\n/* Hero phone: CSS-built iPhone frame and dashboard matching the supplied app reference */
+.hero-iphone{width:min(100%,390px);margin:0 auto;padding:10px;border-radius:58px;background:linear-gradient(145deg,#596164,#070a0b 17%,#15191a 83%,#61686b);box-shadow:0 32px 85px #0009,0 0 0 2px #ffffff30,inset 0 0 0 2px #000}
+.iphone-frame{padding:7px;border-radius:50px;background:#080b0c;position:relative}
+.iphone-frame:before{content:"";position:absolute;z-index:3;top:14px;left:50%;transform:translateX(-50%);width:92px;height:25px;border-radius:20px;background:#050707;box-shadow:inset 0 1px 2px #222}
+.iphone-screen{height:760px;max-height:76vh;min-height:630px;border-radius:43px;overflow:hidden;background:#f3f3f5;color:#18262b;position:relative;display:flex;flex-direction:column;direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif}
+.ios-status{height:42px;flex:none;padding:7px 22px;display:flex;justify-content:space-between;align-items:center;direction:ltr;font-size:14px;font-weight:800;color:#111;background:#f3f3f5}
+.ios-icons{display:flex;align-items:center;gap:7px}.ios-icons b{font-size:12px;background:#111;color:#fff;padding:1px 6px;border-radius:8px}
+.sig{width:18px;height:13px;border-left:4px solid #111;border-right:4px solid #111;position:relative}.sig:before{content:"";position:absolute;left:4px;right:4px;bottom:0;height:9px;background:#111}
+.wifi{width:17px;height:12px;border:3px solid #111;border-color:#111 transparent transparent;border-radius:50%;transform:scaleX(1.2)}
+.app-toolbar{display:flex;align-items:center;gap:8px;padding:13px 15px 20px;position:relative;background:#f8f8f9}
+.toolbar-action,.toolbar-profile{width:39px;height:39px;flex:none;border-radius:50%;display:grid;place-items:center;background:#ebebed;color:#26383c;font-size:20px;font-weight:900}
+.toolbar-title{flex:1;text-align:center;min-width:0}.toolbar-title b{display:block;font-size:20px;line-height:1.3}.toolbar-title small{display:block;color:#667c81;font-size:11px;white-space:nowrap}
+.notification{position:relative}.notification i,.app-bottom span:nth-child(2) i{position:absolute;background:#c52c25;color:#fff;border-radius:50%;font-size:9px;padding:1px 5px;top:-2px;right:-2px;font-style:normal}
+.toolbar-profile{background:#08766d;color:#fff;font-size:28px}
+.app-filter{display:flex;gap:8px;padding:6px 12px}.currency,.pharmacy-select{height:52px;border-radius:30px;background:#e9e9eb;display:flex;align-items:center;justify-content:space-around;font-size:14px;font-weight:900}.currency{width:38%;padding:4px}.currency b{background:#fff;border-radius:28px;padding:9px 15px;box-shadow:0 2px 6px #0002}.currency small{color:#667c81}.pharmacy-select{flex:1}.pharmacy-select b{font-size:22px;color:#667c81}
+.last-seen{text-align:right;color:#667c81;font-size:12px;padding:8px 18px 14px}
+.next-shift{margin:8px 12px;background:#e9e9eb;border-radius:28px;padding:18px 17px;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:108px}
+.shift-meta{display:grid;gap:4px;font-size:11px;color:#667c81}.shift-meta b{font-size:18px;color:#18262b;white-space:nowrap}.shift-meta span{font-size:12px}
+.shift-amount{display:grid;text-align:left;grid-template-columns:auto auto;align-items:center;column-gap:4px}.shift-amount strong{font-size:20px;white-space:nowrap}.shift-amount small{color:#667c81}.shift-amount em{grid-column:1/3;font-size:11px;color:#08766d;font-style:normal;font-weight:900}
+.dashboard-grid{padding:4px 12px 72px;display:grid;grid-template-columns:1fr 1fr;gap:9px;overflow:hidden;flex:1}
+.dash-card{background:#e9e9eb;border-radius:24px;padding:13px 12px;min-height:125px;display:flex;flex-direction:column;gap:4px}.dash-card label{font-size:12px;color:#667c81;font-weight:700}.dash-card strong{font-size:20px;line-height:1.5;white-space:nowrap}.dash-card strong small{font-size:11px;color:#667c81}.dash-card>small{font-size:10px;line-height:1.8;color:#667c81}.dash-card a{color:#08766d;font-size:12px;font-weight:900}.dash-card.waiting strong{color:#aa5b08}
+.app-bottom{position:absolute;bottom:0;right:10px;left:10px;height:67px;border-radius:32px;background:#fffffff2;box-shadow:0 6px 22px #0002;display:flex;align-items:center;justify-content:space-around;color:#667c81}
+.app-bottom span{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;font-size:20px}.app-bottom small{font-size:9px}.app-bottom .selected{background:#fff;color:#08766d;border-radius:26px;padding:5px 17px}
+@media(max-width:760px){
+.hero .w{grid-template-columns:1fr;padding-top:30px 16px 38px;gap:20px}
+.hero .w>div:first-child{text-align:center}.hero h1{font-size:clamp(35px,8vw,48px);line-height:1.55}.hero p{margin:16px auto 22px;font-size:17px;line-height:1.9}
+.hero .cta{justify-content:center}.hero .note{margin-bottom:4px}
+.hero-iphone{width:min(88vw,390px);padding:7px;border-radius:48px}
+.iphone-frame{padding:5px;border-radius:42px}.iphone-frame:before{top:11px;width:78px;height:21px}
+.iphone-screen{height:min(740px,145vw);min-height:610px;max-height:none;border-radius:37px}
+.ios-status{height:39px;padding:7px 19px}
+.app-toolbar{gap:6px;padding:12px 10px 16px}.toolbar-action,.toolbar-profile{width:34px;height:34px}.toolbar-title b{font-size:19px}
+.currency,.pharmacy-select{height:48px;font-size:13px}
+.next-shift{padding:15px 13px}.shift-meta b{font-size:15px}.shift-amount strong{font-size:18px}
+.dashboard-grid{gap:8px;padding:4px 10px 70px}.dash-card{padding:11px 10px;min-height:116px;border-radius:21px}.dash-card strong{font-size:18px}.dash-card label{font-size:11px}
+}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-top:30px}.hero h1{font-size:38px}.fx{grid-template-columns:1fr;gap:20px}.fx:nth-of-type(even) .tx{order:0}h2{font-size:30px}.fin h2{font-size:32px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.mq div{animation:none!important}}
 </style>
 </head>
@@ -182,15 +218,23 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 44px}foot
 <div class="cta"><a class="btn" href="install.html">دانلود و نصب</a><a class="btn g" href="#feat">امکانات فارماشیفت</a></div>
 <div class="note">روی گوشی و کامپیوتر، بدون نصب. فقط یک لینک.</div>
 </div>
-<div class="phone" aria-hidden="true"><div class="scr">
-<div class="hd"><small>طلب از موسس (تومان)</small><b id="cnt">۰</b></div>
-<div class="sh" id="rows">
-<div class="row"><div><b>شیفت عصر</b><small>۲۷ مهر · ۱۶:۰۰–۰۰:۰۰</small></div><span class="chip c">تأییدشده</span></div>
-<div class="row"><div><b>شیفت شب</b><small>۲۹ مهر · ۲۰:۰۰–۰۸:۰۰</small></div><span class="chip p" id="chip">منتظر تأیید</span></div>
-<div class="row"><div><b>شیفت صبح</b><small>۲۰ مهر · ۰۸:۰۰–۱۶:۰۰</small></div><span class="chip s">تسویه‌شده</span></div>
+<div class="hero-iphone" aria-label="پیش‌نمایش HTML داشبورد خانه فارماشیفت">
+<div class="iphone-frame"><div class="iphone-screen">
+<div class="ios-status"><span>۱۲:۴۴ ◖</span><span class="ios-icons"><i class="sig"></i><i class="wifi"></i><b>۷۹</b></span></div>
+<div class="app-toolbar"><span class="toolbar-action">↻</span><span class="toolbar-action">؟</span><div class="toolbar-title"><b>خانه</b><small>آرمان نیکفر · مسئول فنی</small></div><span class="toolbar-action notification">♧<i>۱</i></span><span class="toolbar-profile">○</span></div>
+<div class="app-filter"><span class="currency"><b>ریال</b><small>تومان</small></span><span class="pharmacy-select">سپید (با مؤسس) <b>⌄</b></span></div>
+<div class="last-seen">آخرین: ۱۴:۲۴:۱۴</div>
+<div class="next-shift"><div class="shift-meta">شیفت بعدی <b>۲۳ آذر · ۱۶:۰۰ تا ۲۲:۰۰</b><span>سپید · ۶ ساعت</span></div><div class="shift-amount"><strong>۲۷,۰۰۰,۰۰۰</strong><small>ریال</small><em>برنامه‌ریزی‌شده</em></div></div>
+<div class="dashboard-grid">
+<div class="dash-card"><label>درآمد خالص این ماه</label><strong>۳۲۱,۴۷۵,۰۰۰</strong><small>ریال — بر اساس ماه شیفت · ▼ ۳۰٪ نسبت به ماه قبل</small></div>
+<div class="dash-card"><label>ساعت کارکرد آذر</label><strong>۸۴ <small>ساعت</small></strong><small>۱۵ شیفت تأییدشده</small></div>
+<div class="dash-card"><label>کارکرد ناخالص این ماه</label><strong>۲۳۸,۵۰۰,۰۰۰</strong><small>ریال — ۲ شیفت در انتظار تأیید</small></div>
+<div class="dash-card"><label>مانده مطالبات</label><strong>۱۷۰,۷۷۵,۰۰۰</strong><small>ریال — شامل مانده انتقالی</small></div>
+<div class="dash-card"><label>برآورد درآمد تا پایان ماه</label><strong>۳۴۶,۵۰۰,۰۰۰</strong><small>ریال · سپید · غیرقطعی</small><a>جزئیات</a></div>
+<div class="dash-card waiting"><label>پرداخت در انتظار تأیید شما</label><strong>۱</strong></div>
 </div>
-<div class="toast" id="toast"><b>✓</b> موسس شیفت شب را تأیید کرد</div>
-</div></div>
+<div class="app-bottom"><span>▤<small>گزارش‌ها</small></span><span>▰<i>۱</i><small>مالی</small></span><span>◷<small>شیفت‌ها</small></span><span class="selected">⌂<small>خانه</small></span></div>
+</div></div></div>
 </div></div>
 
 <div class="mq"><div id="mq"></div></div>
