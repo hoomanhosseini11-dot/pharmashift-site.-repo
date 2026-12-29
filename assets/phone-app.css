@@ -1,0 +1,1452 @@
+/* ==========================================================================
+   PharmaShift Real App UI — Isolated 393x852 CSS-Pixel Viewport
+   Extracted read-only from hoomanhosseini11-dot/shift (base.css & refinements)
+   Strict px units, zero media queries — scaled uniformly via transform: scale()
+   Covers BOTH Pharmacist & Pharmacy Owner panels + Real Invoice Report Sheet
+   ========================================================================== */
+
+.ps-vp {
+  --bg: #f3f3f4;
+  --cd: #ebebed;
+  --cd2: #ffffff;
+  --tr: #e1e1e4;
+  --tx: #18262b;
+  --mu: #667a80;
+  --pr: #0b6e66;
+  --bd: #dde5e4;
+  --ok: #157a3b;
+  --wa: #a8590a;
+  --er: #b3261e;
+  --bl: #2b6fd6;
+  --p: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate(20%2024)%20rotate(-35%2020%209)%22%3E%3Crect%20width%3D%2240%22%20height%3D%2218%22%20rx%3D%229%22%2F%3E%3Cpath%20d%3D%22M20%200v18%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M120%2020v16M112%2028h16%22%2F%3E%3Crect%20x%3D%22178%22%20y%3D%2226%22%20width%3D%2226%22%20height%3D%2230%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%22181%22%20y%3D%2216%22%20width%3D%2220%22%20height%3D%2210%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M191%2034v14M184%2041h14%22%2F%3E%3Cpath%20d%3D%22M70%20108c-14-9-16-18-9-23%204-3%208-1%209%203%201-4%205-6%209-3%207%205%205%2014-9%2023z%22%2F%3E%3Cg%20transform%3D%22rotate(-40%20150%20100)%22%3E%3Crect%20x%3D%22128%22%20y%3D%2292%22%20width%3D%2234%22%20height%3D%2214%22%20rx%3D%223%22%2F%3E%3Cpath%20d%3D%22M162%2099h14M128%2099h-10M118%2092v14M140%2092v5M148%2092v5M156%2092v5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M208%2092v34a8%208%200%200%200%2016%200V92M205%2092h22M208%20108h16%22%2F%3E%3Cpath%20d%3D%22M22%20140c0-16%2010-26%2026-28%200%2016-10%2028-26%2028zM22%20140l16-16%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22165%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22118%22%20cy%3D%22160%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22128%22%20cy%3D%22182%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M99%20164l15-3M120%20164l6%2014%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%22180%22%20width%3D%2238%22%20height%3D%2228%22%20rx%3D%225%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22190%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22190%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22200%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22190%22%20r%3D%227%22%2F%3E%3Cpath%20d%3D%22M190%20178v5M190%20197v5M178%20190h5M197%20190h5M182%20182l3%203M195%20195l3%203M198%20182l-3%203M185%20195l-3%203%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22222%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M143%20222h14%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2240%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22215%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22165%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2280%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22215%22%20r%3D%221.5%22%2F%3E%3C%2Fsvg%3E");
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 393px;
+  height: 852px;
+  transform-origin: top left;
+  transform: scale(var(--vp-scale, 1));
+  background: var(--bg);
+  color: var(--tx);
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 400;
+  direction: rtl;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.ps-vp *,
+.ps-vp *::before,
+.ps-vp *::after {
+  box-sizing: border-box;
+}
+
+.ps-vp [hidden] {
+  display: none !important;
+}
+
+/* Real app medical SVG pattern layer */
+.ps-vp-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--pr);
+  opacity: 0.13;
+  -webkit-mask-image: var(--p);
+  mask-image: var(--p);
+  -webkit-mask-size: 150px 150px;
+  mask-size: 150px 150px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+/* Authentic iOS Status Bar — vertically centered on Dynamic Island midline */
+.ps-ios-status {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 54px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 23px 0 31px;
+  direction: ltr;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(243, 243, 244, 0.94) 0%, rgba(243, 243, 244, 0.78) 68%, rgba(243, 243, 244, 0) 100%);
+}
+
+.ps-ios-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 4.5px;
+  color: #0b0d0e;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 1;
+}
+
+.ps-ios-bell {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+.ps-ios-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 5.5px;
+  color: #0b0d0e;
+}
+
+.ps-ios-signal {
+  width: 17px;
+  height: 11px;
+  display: block;
+}
+
+.ps-ios-lte {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  line-height: 1;
+  color: #0b0d0e;
+}
+
+.ps-ios-battery-svg {
+  width: 28px;
+  height: 13.5px;
+  display: block;
+}
+
+/* Scrollable App Content Canvas */
+.ps-scroll {
+  position: relative;
+  z-index: 1;
+  width: 393px;
+  height: 852px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  padding: 69px 14px 106px;
+}
+
+.ps-scroll.is-sheet-view {
+  padding: 58px 10px 30px;
+}
+
+.ps-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.ps-screen-stage {
+  animation: psScreenIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes psScreenIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* App Buttons Base */
+.ps-vp button {
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--tx);
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ps-vp button.p {
+  background: var(--pr);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 700;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: filter 150ms ease, transform 120ms ease;
+}
+
+.ps-vp button.p:active {
+  transform: scale(0.98);
+}
+
+.ps-vp button.d-btn {
+  background: rgba(179, 38, 30, 0.08);
+  color: var(--er);
+  border: 1px solid rgba(179, 38, 30, 0.35);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 700;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ps-vp button.out-btn {
+  background: var(--cd2);
+  color: var(--pr);
+  border: 1px solid rgba(11, 110, 102, 0.38);
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-weight: 700;
+  min-height: 44px;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ps-vp button.wide {
+  width: 100%;
+  border-radius: 14px;
+  min-height: 46px;
+}
+
+/* 1. Header (.hd) — exact from base.css */
+.ps-vp .hd {
+  display: grid;
+  grid-template-columns: 92px 1fr 92px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.ps-vp .hd .hl {
+  display: flex;
+  gap: 8px;
+  justify-self: start;
+}
+
+.ps-vp .hd .hr {
+  display: flex;
+  gap: 8px;
+  justify-self: end;
+}
+
+.ps-vp .hd .t {
+  text-align: center;
+  min-width: 0;
+}
+
+.ps-vp .hd .t b {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.3;
+  display: block;
+  color: var(--tx);
+}
+
+.ps-vp .hd .t b.sm-title {
+  font-size: 20px;
+}
+
+.ps-vp .hd .t small {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--mu);
+  display: block;
+  white-space: nowrap;
+}
+
+.ps-vp .hd .c {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 17px;
+  border: 0;
+  padding: 0;
+}
+
+.ps-vp .hd .av {
+  background: var(--pr);
+  color: #fff;
+  overflow: hidden;
+}
+
+.ps-vp .hd .av svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ps-vp .hd .rb {
+  background: var(--cd);
+  color: var(--tx);
+  font-size: 19px;
+}
+
+.ps-vp .hd .rb-help {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.ps-vp .hd .rb-refresh svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.ps-vp .hd .bd {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--er);
+  color: #fff;
+  font: 700 10px/18px "Vazirmatn", Tahoma, sans-serif;
+  font-style: normal;
+  text-align: center;
+  padding: 0 4px;
+}
+
+/* 2. Pharmacy Selector + Unit Toggle (.ph-sel) */
+.ps-vp .ph-sel {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ps-vp .chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 160px;
+  background: var(--cd);
+  border: 0;
+  border-radius: 99px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: right;
+  color: var(--tx);
+}
+
+.ps-vp .chip span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.ps-vp .chip svg {
+  flex: none;
+  color: var(--mu);
+}
+
+.ps-vp .usw {
+  display: inline-block;
+}
+
+.ps-vp .pl {
+  display: inline-flex;
+  position: relative;
+  background: var(--tr);
+  border-radius: 99px;
+  padding: 4px;
+  gap: 2px;
+  margin: 0;
+  min-width: 140px;
+  user-select: none;
+}
+
+.ps-vp .pl.full {
+  display: flex;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.ps-vp .seg .ind {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 0;
+  background: var(--cd2);
+  border-radius: 99px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+  transition: transform 280ms cubic-bezier(0.4, 0, 0.2, 1), width 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ps-vp .seg button {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  padding: 7px 14px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mu);
+  white-space: nowrap;
+  transition: color 200ms ease;
+}
+
+.ps-vp .seg button.on {
+  color: var(--tx);
+  font-weight: 800;
+}
+
+.ps-vp .upd {
+  width: 100%;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--mu);
+  margin-top: -2px;
+  text-align: right;
+}
+
+/* 3. Cards, Banners, Next Shift, KPIs */
+.ps-vp .card {
+  background: var(--cd);
+  border: 0;
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.ps-vp .gc {
+  background: var(--cd);
+  border-radius: 20px;
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.ps-vp .gt {
+  font-weight: 800;
+  font-size: 14px;
+  margin: 14px 4px 8px;
+  color: var(--tx);
+}
+
+.ps-vp .ml {
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--mu);
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.ps-vp .mu {
+  color: var(--mu);
+}
+
+.ps-vp .bn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #e9dfd2;
+  border-radius: 20px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.ps-vp .bn small {
+  display: block;
+  color: var(--wa);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ps-vp .bn b {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--tx);
+}
+
+.ps-vp .bn span {
+  color: var(--wa);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.ps-vp .nx .r {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.ps-vp .nx .r b {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.65;
+  color: var(--tx);
+  white-space: nowrap;
+}
+
+.ps-vp .nx .r b small {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--mu);
+}
+
+.ps-vp .nx small {
+  color: var(--mu);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.ps-vp .st {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.7;
+}
+
+.ps-vp .st.n { color: var(--pr); }
+.ps-vp .st.p { color: var(--wa); }
+.ps-vp .st.c { color: var(--bl); }
+.ps-vp .st.s { color: var(--ok); }
+
+/* KPI Grid */
+.ps-vp .kps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.ps-vp .kp {
+  background: var(--cd);
+  border: 0;
+  border-radius: 20px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ps-vp .kp.full {
+  grid-column: 1 / -1;
+}
+
+.ps-vp .kp span {
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--mu);
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.ps-vp .kp b {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--tx);
+  line-height: 1.5;
+}
+
+.ps-vp .kp.warn b {
+  color: var(--wa);
+}
+
+.ps-vp .kp small {
+  color: var(--mu);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.ps-vp .hu {
+  font-style: normal;
+  font-size: 0.5em;
+  font-weight: 600;
+  color: var(--mu);
+}
+
+.ps-vp .projection-card details {
+  font-size: 12px;
+  color: var(--mu);
+  margin-top: 2px;
+}
+
+.ps-vp .projection-card summary {
+  cursor: pointer;
+  font-weight: 800;
+  color: var(--pr);
+  list-style: none;
+  line-height: 1.7;
+}
+
+.ps-vp .projection-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.ps-vp .projection-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--bd);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+/* 4. Real App Calendar (.cal, .cn, .cpc, .cpb) */
+.ps-vp .ps-cal-card {
+  margin-bottom: 0;
+  padding-top: 14px;
+  padding-bottom: 18px;
+}
+
+.ps-vp .cpc {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  margin: 18px 0 10px;
+}
+
+.ps-vp .cpc.tight {
+  margin: 10px 0 12px;
+  flex-wrap: wrap;
+}
+
+.ps-vp .cpb {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  max-width: 150px;
+  border: 1px solid var(--bd);
+  background: transparent;
+  color: var(--tx);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: opacity 150ms ease, transform 120ms ease;
+}
+
+.ps-vp .cpb i {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--c);
+  background: transparent;
+}
+
+.ps-vp .cpb.all.on {
+  background: var(--pr);
+  border-color: var(--pr);
+  color: #fff;
+}
+
+.ps-vp .cpb[data-p].on {
+  background: var(--c);
+  border-color: var(--c);
+  color: #263c36;
+}
+
+.ps-vp .cpb[data-p].on i {
+  border-color: #40534d;
+  background: #40534d;
+}
+
+.ps-vp .cpb.off {
+  color: var(--mu);
+  opacity: 0.55;
+}
+
+.ps-vp .cn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.ps-vp .cn b {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.ps-vp .cn b .yr {
+  color: var(--mu);
+  font-weight: 400;
+}
+
+.ps-vp .cn button {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--cd2);
+  border: 1px solid rgba(11, 110, 102, 0.25);
+  color: var(--pr);
+  display: grid;
+  place-items: center;
+}
+
+.ps-vp .cal {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  text-align: center;
+}
+
+.ps-vp .cal .h {
+  font-size: 11px;
+  color: var(--mu);
+  padding-bottom: 4px;
+}
+
+.ps-vp .cal .d {
+  position: relative;
+  aspect-ratio: 1;
+  max-width: 44px;
+  width: 100%;
+  justify-self: center;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: var(--tx);
+  cursor: pointer;
+  border: 1.5px solid transparent;
+}
+
+.ps-vp .cal .d.pst { opacity: 0.5; }
+.ps-vp .cal .d.tdy { color: var(--pr); font-weight: 800; border-color: var(--pr); }
+.ps-vp .cal .d.n { border: 1.5px dashed var(--pr); color: var(--pr); font-weight: 700; }
+.ps-vp .cal .d.sel { outline: 2px solid var(--tx); outline-offset: 1px; opacity: 1; }
+
+.ps-vp .cdt {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  direction: ltr;
+  pointer-events: none;
+}
+
+.ps-vp .cdt u {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(24, 38, 43, 0.22);
+}
+
+.ps-vp .dls {
+  margin-top: 12px;
+  border-top: 1px solid var(--bd);
+  padding-top: 10px;
+}
+
+.ps-vp .dh {
+  font-weight: 800;
+  font-size: 13px;
+  color: var(--mu);
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ps-vp .dr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--bd);
+}
+
+.ps-vp .dr:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ps-vp .dm {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ps-vp .dn {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ps-vp .dm small {
+  font-size: 11px;
+  color: var(--mu);
+}
+
+.ps-vp .dv {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.ps-vp .pdt {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-inline-end: 6px;
+  box-shadow: 0 0 0 1px rgba(24, 38, 43, 0.2);
+}
+
+.ps-vp .b-tag {
+  padding: 1px 9px;
+  border-radius: 99px;
+  font-size: 11px;
+  border: 1px solid currentColor;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ps-vp .b-tag.ok { color: var(--ok); }
+.ps-vp .b-tag.wa { color: var(--wa); }
+.ps-vp .b-tag.pr { color: var(--pr); }
+
+/* 5. Real App Rows & Forms */
+.ps-vp .srow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 50px;
+  border-bottom: 1px solid var(--bd);
+  font-size: 13.5px;
+}
+
+.ps-vp .srow:last-child { border-bottom: 0; }
+.ps-vp .srow .k { color: var(--mu); font-weight: 500; }
+.ps-vp .srow .v { font-weight: 700; color: var(--pr); display: inline-flex; align-items: center; gap: 6px; }
+.ps-vp .srow .v.plain { color: var(--tx); }
+
+.ps-vp .plus {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--tx);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 500;
+  flex: none;
+}
+
+.ps-vp .srow.add {
+  justify-content: flex-start;
+  gap: 12px;
+  min-height: 56px;
+  font-weight: 700;
+}
+
+.ps-vp .ios {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  border-radius: 99px;
+  background: var(--tr);
+  flex: none;
+  transition: background-color 220ms ease;
+}
+
+.ps-vp .ios::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  transition: transform 240ms cubic-bezier(0.3, 0.9, 0.3, 1);
+}
+
+.ps-vp .ios.on { background: var(--pr); }
+.ps-vp .ios.on::after { transform: translateX(-20px); }
+
+.ps-vp .bulk-box {
+  background: var(--cd);
+  border-radius: 18px;
+  padding: 12px 14px;
+  font-size: 12.5px;
+  color: var(--tx);
+  line-height: 1.9;
+  margin-bottom: 10px;
+}
+
+.ps-vp .bulk-row {
+  display: grid;
+  grid-template-columns: 24px 1fr auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--bd);
+  font-size: 12px;
+}
+
+.ps-vp .bulk-row:last-child { border-bottom: 0; }
+
+.ps-vp .bulk-chk {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--pr);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ps-vp .wk-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin: 10px 0 4px;
+}
+
+.ps-vp .wk-days span {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--bg);
+  color: var(--mu);
+}
+
+.ps-vp .wk-days span.on {
+  background: var(--pr);
+  color: #fff;
+}
+
+/* 6. Real Stacked 6-Month Income Chart (.ich) */
+.ps-vp .lg {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 8px 0 6px;
+  font-size: 11.5px;
+  color: var(--tx);
+}
+
+.ps-vp .lg span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ps-vp .lg i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.ps-vp .ch {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  height: 168px;
+  padding-top: 22px;
+  margin-top: 6px;
+}
+
+.ps-vp .cm {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  height: 100%;
+  min-width: 0;
+  cursor: pointer;
+  transition: opacity 200ms ease;
+}
+
+.ps-vp .ich.has .cm:not(.on) { opacity: 0.42; }
+.ps-vp .cm.on .cl { color: var(--tx); font-weight: 800; }
+
+.ps-vp .ib {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 1px solid var(--bd);
+}
+
+.ps-vp .icw {
+  position: relative;
+  width: 100%;
+  max-width: 38px;
+  min-height: 4px;
+}
+
+.ps-vp .icw > span {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  color: var(--mu);
+  white-space: nowrap;
+  padding-bottom: 3px;
+}
+
+.ps-vp .sk {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  border-radius: 7px 7px 0 0;
+  overflow: hidden;
+}
+
+.ps-vp .sk i {
+  display: block;
+  width: 100%;
+  flex: none;
+}
+
+.ps-vp .cl {
+  font-size: 11px;
+  color: var(--mu);
+  white-space: nowrap;
+}
+
+/* 7. Real Printable Invoice Report Sheet (.pbar + .sheet — exact from base.css & reports.js) */
+.ps-vp .pbar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.ps-vp .pbar button {
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ps-vp .pbar button.pbar-sec {
+  background: var(--cd2);
+  color: var(--pr);
+  border: 1px solid rgba(11, 110, 102, 0.35);
+}
+
+.ps-vp .sheet {
+  background: #ffffff;
+  color: #18262b;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.ps-vp .sh-h {
+  background: linear-gradient(135deg, #0a5d57, #12988a);
+  color: #ffffff;
+  padding: 15px 14px;
+}
+
+.ps-vp .sh-br {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ps-vp .sh-br i {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #0b6e66;
+  flex: none;
+  overflow: hidden;
+}
+
+.ps-vp .sh-br i svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ps-vp .sh-k {
+  font-size: 11px;
+  opacity: 0.88;
+}
+
+.ps-vp .sh-n {
+  font-size: 19px;
+  font-weight: 800;
+  margin: 2px 0 11px;
+}
+
+.ps-vp .sh-m {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ps-vp .sh-m div {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9px;
+  padding: 6px 9px;
+}
+
+.ps-vp .sh-m div.w2 {
+  grid-column: 1 / -1;
+}
+
+.ps-vp .sh-m span {
+  display: block;
+  font-size: 10.5px;
+  opacity: 0.9;
+}
+
+.ps-vp .sh-m b {
+  font-size: 12px;
+  font-weight: 700;
+  display: block;
+}
+
+.ps-vp .sh-b {
+  padding: 12px 10px 14px;
+}
+
+.ps-vp .sheet table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 11px;
+}
+
+.ps-vp .sheet th,
+.ps-vp .sheet td {
+  padding: 6.5px 4px;
+  border-bottom: 1px solid #dde8e6;
+  text-align: center;
+  color: #18262b;
+}
+
+.ps-vp .sheet th {
+  background: #e3f2ef;
+  color: #0b6e66;
+  font-weight: 800;
+  font-size: 10.5px;
+}
+
+.ps-vp .sheet td.dy {
+  background: #f1f8f6;
+  font-weight: 800;
+  color: #0b6e66;
+  border-right: 1px solid #cfe3df;
+}
+
+.ps-vp .sh-s {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.ps-vp .sh-s div {
+  flex: 1;
+  border: 1px solid #cfe3df;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #f6fbfa;
+}
+
+.ps-vp .sh-s div.am {
+  background: #fff7e6;
+  border-color: #e8c777;
+}
+
+.ps-vp .sh-s span {
+  display: block;
+  font-size: 10.5px;
+  color: #667a80;
+}
+
+.ps-vp .sh-s b {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #0b6e66;
+}
+
+.ps-vp .sh-s div.am b {
+  color: #8a5a00;
+}
+
+.ps-vp .sh-g {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.ps-vp .sh-g div {
+  flex: 1;
+  border-top: 1.5px solid #9fb5b2;
+  padding-top: 5px;
+  text-align: center;
+  color: #667a80;
+  font-size: 10.5px;
+  min-height: 36px;
+}
+
+.ps-vp .sh-f {
+  text-align: center;
+  color: #8aa0a3;
+  font-size: 10px;
+  padding: 0 0 10px;
+}
+
+/* 8. Approval Queue & Payment Rows */
+.ps-vp .lr-card {
+  background: var(--cd);
+  border-radius: 20px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ps-vp .lr-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ps-vp .lr-top b {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.ps-vp .lr-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.ps-vp .lr-done {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(21, 122, 59, 0.12);
+  color: var(--ok);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ps-vp .lr-rej {
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(179, 38, 30, 0.1);
+  color: var(--er);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ps-vp .ph-card {
+  background: var(--cd);
+  border-radius: 18px;
+  padding: 13px 15px;
+  margin-bottom: 9px;
+}
+
+.ps-vp .ph-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ps-vp .ph-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ps-vp .ph-card-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(24, 38, 43, 0.2);
+}
+
+.ps-vp .ph-card-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.ps-vp .ph-card-btns span {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--pr);
+  background: var(--bg);
+  border: 1px solid rgba(11, 110, 102, 0.35);
+  border-radius: 11px;
+  padding: 7px 8px;
+}
+
+/* 9. Floating Bottom Navigation (.nav) — exact from base.css */
+.ps-vp .nav {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 32px;
+  z-index: 15;
+  border: 0;
+  border-radius: 99px;
+  background: var(--cd);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.13);
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  user-select: none;
+}
+
+.ps-vp .nav .nind {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 0;
+  background: var(--cd2);
+  border-radius: 99px;
+  pointer-events: none;
+  z-index: 0;
+  transition: transform 280ms cubic-bezier(0.4, 0, 0.2, 1), width 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ps-vp .nav button {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  max-width: 150px;
+  border: 0;
+  background: none;
+  color: var(--mu);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 2px;
+  font-size: 10.5px;
+  line-height: 1.3;
+  font-weight: 600;
+  border-radius: 99px;
+  text-align: center;
+  transition: color 200ms ease;
+}
+
+.ps-vp .nav button.on {
+  color: var(--pr);
+}
+
+.ps-vp .nav button svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ps-vp .nav button i {
+  position: absolute;
+  top: 1px;
+  left: calc(50% + 3px);
+  min-width: 17px;
+  height: 17px;
+  border-radius: 9px;
+  background: var(--er);
+  color: #fff;
+  font: 700 10px/17px "Vazirmatn", Tahoma, sans-serif;
+  text-align: center;
+  font-style: normal;
+  padding: 0 4px;
+}
+
+/* iOS Home Indicator */
+.ps-ios-homebar {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translateX(-50%);
+  width: 138px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(11, 13, 14, 0.88);
+  z-index: 25;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-vp .seg .ind,
+  .ps-vp .nav .nind,
+  .ps-screen-stage {
+    transition: none !important;
+    animation: none !important;
+  }
+}
