@@ -2668,6 +2668,24 @@ html[data-capture="viewport"] .ps-vp {
   .tour-step {
     min-height: 0;
     padding: 20px 18px;
+    opacity: 0.78;
+    border-radius: 22px;
+  }
+  .tour-step.is-active {
+    opacity: 1;
+  }
+  .hero-card::before,
+  .tour-shell::before,
+  .role-box.owner::before,
+  .panel-card.owner-panel::before,
+  .final-cta::before,
+  .fp-phone-box::before,
+  .fp-cta-bar::before,
+  .install-hero::before {
+    opacity: 0.085;
+  }
+  .site-footer::before {
+    opacity: 0.16;
   }
   .install-qr-box {
     display: none;
