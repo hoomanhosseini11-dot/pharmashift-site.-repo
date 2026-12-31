@@ -987,6 +987,51 @@
     });
   }
 
+  // Universal Smooth Sliding Pill Thumb for all .hero-role-bar and .seg-switch controls
+  function initSlidingPills() {
+    document.querySelectorAll(".hero-role-bar, .seg-switch").forEach(function (bar) {
+      if (bar.querySelector(":scope > .seg-thumb")) return;
+      var thumb = document.createElement("span");
+      thumb.className = "seg-thumb";
+      thumb.setAttribute("aria-hidden", "true");
+      bar.insertBefore(thumb, bar.firstChild);
+      bar.classList.add("has-thumb");
+
+      function sync(instant) {
+        var active = bar.querySelector("button.on");
+        if (!active || !active.offsetWidth) return;
+        if (instant || reducedMotion) thumb.style.transition = "none";
+        thumb.style.width = active.offsetWidth + "px";
+        thumb.style.height = active.offsetHeight + "px";
+        thumb.style.transform = "translate3d(" + active.offsetLeft + "px, " + active.offsetTop + "px, 0)";
+        if (instant || reducedMotion) {
+          void thumb.offsetWidth;
+          thumb.style.transition = "";
+        }
+      }
+
+      sync(true);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () { sync(true); });
+      }
+      if (typeof ResizeObserver !== "undefined") {
+        new ResizeObserver(function () { sync(true); }).observe(bar);
+      }
+      window.addEventListener("resize", function () { sync(true); });
+
+      if (typeof MutationObserver !== "undefined") {
+        var mo = new MutationObserver(function () { sync(false); });
+        bar.querySelectorAll("button").forEach(function (b) {
+          mo.observe(b, { attributes: true, attributeFilter: ["class"] });
+        });
+      }
+      bar.addEventListener("click", function () {
+        requestAnimationFrame(function () { sync(false); });
+      });
+    });
+  }
+  initSlidingPills();
+
   // Hero Interactive Role Switcher (Pharmacist Home <-> Owner Home)
   var heroRoleBar = document.getElementById("heroRoleSwitch");
   if (heroRoleBar && instances.heroPhone) {

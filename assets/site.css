@@ -23,6 +23,8 @@
   --text-heading: clamp(1.65rem, 2.7vw, 2.3rem);
   --text-body: 1rem;
   --text-sm: 0.875rem;
+  /* Authentic PharmaShift app medical SVG pattern */
+  --site-app-pattern: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate(20%2024)%20rotate(-35%2020%209)%22%3E%3Crect%20width%3D%2240%22%20height%3D%2218%22%20rx%3D%229%22%2F%3E%3Cpath%20d%3D%22M20%200v18%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M120%2020v16M112%2028h16%22%2F%3E%3Crect%20x%3D%22178%22%20y%3D%2226%22%20width%3D%2226%22%20height%3D%2230%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%22181%22%20y%3D%2216%22%20width%3D%2220%22%20height%3D%2210%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M191%2034v14M184%2041h14%22%2F%3E%3Cpath%20d%3D%22M70%20108c-14-9-16-18-9-23%204-3%208-1%209%203%201-4%205-6%209-3%207%205%205%2014-9%2023z%22%2F%3E%3Cg%20transform%3D%22rotate(-40%20150%20100)%22%3E%3Crect%20x%3D%22128%22%20y%3D%2292%22%20width%3D%2234%22%20height%3D%2214%22%20rx%3D%223%22%2F%3E%3Cpath%20d%3D%22M162%2099h14M128%2099h-10M118%2092v14M140%2092v5M148%2092v5M156%2092v5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M208%2092v34a8%208%200%200%200%2016%200V92M205%2092h22M208%20108h16%22%2F%3E%3Cpath%20d%3D%22M22%20140c0-16%2010-26%2026-28%200%2016-10%2028-26%2028zM22%20140l16-16%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22165%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22118%22%20cy%3D%22160%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22128%22%20cy%3D%22182%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M99%20164l15-3M120%20164l6%2014%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%22180%22%20width%3D%2238%22%20height%3D%2228%22%20rx%3D%225%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22190%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22190%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22200%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22190%22%20r%3D%227%22%2F%3E%3Cpath%20d%3D%22M190%20178v5M190%20197v5M178%20190h5M197%20190h5M182%20182l3%203M195%20195l3%203M198%20182l-3%203M185%20195l-3%203%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22222%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M143%20222h14%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2240%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22215%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22165%22%20cy%3D%22150%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2280%22%20r%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22215%22%20r%3D%221.5%22%2F%3E%3C%2Fsvg%3E");
 }
 
 *,
@@ -315,11 +317,17 @@ p {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 0;
+  border-radius: inherit;
   pointer-events: none;
-  background-image: radial-gradient(rgba(184, 221, 208, 0.085) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.52) 0%, transparent 82%);
-  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.52) 0%, transparent 82%);
+  background: var(--site-mint);
+  opacity: 0.06;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 168px 168px;
+  mask-size: 168px 168px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
 }
 
 .hero-grid {
@@ -391,6 +399,7 @@ p {
 }
 
 .hero-role-bar {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -401,21 +410,54 @@ p {
 }
 
 .hero-role-bar button {
+  position: relative;
+  z-index: 1;
   border: 0;
   background: transparent;
-  color: rgba(235, 246, 243, 0.82);
+  color: rgba(235, 246, 243, 0.84);
   font-family: inherit;
   font-size: 0.8rem;
   font-weight: 700;
   padding: 6px 14px;
   border-radius: 999px;
   cursor: pointer;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition: color 240ms ease;
 }
 
 .hero-role-bar button.on {
   background: var(--site-mint);
   color: #062523;
+}
+
+.hero-role-bar.has-thumb button.on {
+  background: transparent;
+}
+
+/* Shared smooth sliding capsule thumb across all segmented switchers site-wide */
+.seg-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--site-primary);
+  box-shadow: 0 4px 14px rgba(11, 110, 102, 0.24);
+  transition:
+    transform 340ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 340ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 340ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, width;
+}
+
+.hero-role-bar .seg-thumb,
+.fp-phone-box .seg-switch .seg-thumb {
+  background: var(--site-mint);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+body.theme-owner .fp-phone-box .seg-switch .seg-thumb {
+  background: var(--site-mint-soft);
 }
 
 .hero-interact-hint {
@@ -691,6 +733,9 @@ p {
 }
 
 .role-box {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   border-radius: 28px;
   padding: clamp(28px, 3.5vw, 40px);
   display: flex;
@@ -699,14 +744,44 @@ p {
   gap: 20px;
 }
 
+.role-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 160px 160px;
+  mask-size: 160px 160px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.role-box > * {
+  position: relative;
+  z-index: 1;
+}
+
 .role-box.pharmacist {
   background: linear-gradient(155deg, #ffffff 0%, #eef7f4 100%);
-  border: 1px solid rgba(11, 110, 102, 0.18);
+  border: 1px solid rgba(11, 110, 102, 0.16);
+}
+
+.role-box.pharmacist::before {
+  background: var(--site-primary);
+  opacity: 0.055;
 }
 
 .role-box.owner {
   background: linear-gradient(155deg, #062523 0%, #0a3d37 100%);
   color: #ffffff;
+}
+
+.role-box.owner::before {
+  background: var(--site-mint);
+  opacity: 0.06;
 }
 
 .role-kicker {
@@ -759,13 +834,39 @@ p {
 
 .tour-shell {
   position: relative;
+  isolation: isolate;
   border-radius: var(--site-radius);
   background:
-    radial-gradient(760px 540px at 22% 24%, rgba(184, 221, 208, 0.14) 0%, transparent 64%),
-    radial-gradient(620px 480px at 84% 76%, rgba(11, 110, 102, 0.34) 0%, transparent 66%),
+    radial-gradient(620px 440px at 82% 18%, rgba(184, 221, 208, 0.2) 0%, transparent 62%),
+    radial-gradient(560px 460px at 76% 52%, rgba(16, 136, 124, 0.32) 0%, transparent 64%),
+    radial-gradient(640px 480px at 84% 86%, rgba(184, 221, 208, 0.18) 0%, transparent 62%),
+    radial-gradient(680px 500px at 18% 36%, rgba(11, 110, 102, 0.28) 0%, transparent 66%),
     linear-gradient(160deg, #051e1c 0%, #08302c 52%, #062220 100%);
   color: #ffffff;
   padding: clamp(32px, 4.5vw, 56px) clamp(22px, 4vw, 54px);
+}
+
+/* Subtle medical pattern inside tour canvas so frosted glass cards visibly refract depth (sticky-safe!) */
+.tour-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--site-mint);
+  opacity: 0.055;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 168px 168px;
+  mask-size: 168px 168px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.tour-shell > * {
+  position: relative;
+  z-index: 1;
 }
 
 .tour-shell .band-head h2 {
@@ -830,31 +931,106 @@ p {
 }
 
 .tour-step {
-  padding: 32px 26px;
-  border-radius: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-right: 3px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.03);
+  position: relative;
+  overflow: hidden;
+  padding: 34px 28px;
+  border-radius: 28px;
+  border: 0;
+  background: linear-gradient(
+    145deg,
+    rgba(184, 221, 208, 0.07) 0%,
+    rgba(11, 110, 102, 0.04) 60%,
+    rgba(255, 255, 255, 0.015) 100%
+  );
+  backdrop-filter: blur(20px) saturate(145%);
+  -webkit-backdrop-filter: blur(20px) saturate(145%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 12px 30px rgba(0, 0, 0, 0.16);
   cursor: pointer;
-  transition: background-color 220ms ease, border-color 220ms ease, opacity 220ms ease;
-  opacity: 0.56;
+  transition: background 280ms ease, box-shadow 280ms ease, opacity 240ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.58;
   min-height: min(56vh, 460px);
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
+.tour-step::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    420px 260px at 88% 12%,
+    rgba(184, 221, 208, 0.16) 0%,
+    rgba(255, 255, 255, 0.03) 45%,
+    transparent 74%
+  );
+  opacity: 0.35;
+  transition: opacity 280ms ease;
+}
+
+.tour-step > * {
+  position: relative;
+  z-index: 1;
+}
+
+.tour-step:hover {
+  opacity: 0.88;
+  background: linear-gradient(
+    145deg,
+    rgba(184, 221, 208, 0.13) 0%,
+    rgba(13, 126, 116, 0.08) 58%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    0 16px 38px rgba(0, 0, 0, 0.22);
+}
+
+.tour-step:hover::before {
+  opacity: 0.72;
+}
+
 .tour-step.is-active {
-  background: rgba(184, 221, 208, 0.1);
-  border-color: rgba(184, 221, 208, 0.24);
-  border-right-color: var(--site-mint);
+  background: linear-gradient(
+    145deg,
+    rgba(184, 221, 208, 0.18) 0%,
+    rgba(15, 134, 123, 0.11) 56%,
+    rgba(255, 255, 255, 0.045) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 22px 52px rgba(0, 0, 0, 0.28),
+    0 0 36px rgba(184, 221, 208, 0.1);
   opacity: 1;
 }
 
+.tour-step.is-active::before {
+  opacity: 1;
+}
+
+.tour-step.is-active:hover {
+  background: linear-gradient(
+    145deg,
+    rgba(184, 221, 208, 0.23) 0%,
+    rgba(17, 146, 134, 0.145) 56%,
+    rgba(255, 255, 255, 0.065) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 24px 56px rgba(0, 0, 0, 0.3),
+    0 0 42px rgba(184, 221, 208, 0.15);
+}
+
 .tour-step[data-role="owner"].is-active {
-  background: rgba(223, 240, 233, 0.12);
-  border-color: rgba(223, 240, 233, 0.28);
-  border-right-color: var(--site-mint-soft);
+  background: linear-gradient(
+    145deg,
+    rgba(223, 240, 233, 0.19) 0%,
+    rgba(15, 134, 123, 0.115) 56%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
 }
 
 .tour-step-role {
@@ -916,8 +1092,31 @@ p {
    Sections 4 & 5: Pharmacist Panel (Clinical Mint) vs Owner Panel (Deep Navy)
    -------------------------------------------------------------------------- */
 .panel-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   border-radius: var(--site-radius);
   padding: clamp(32px, 4.4vw, 56px);
+}
+
+.panel-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 168px 168px;
+  mask-size: 168px 168px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.panel-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .panel-card.pharmacist-panel {
@@ -925,11 +1124,21 @@ p {
   border: 1px solid rgba(11, 110, 102, 0.16);
 }
 
+.panel-card.pharmacist-panel::before {
+  background: var(--site-primary);
+  opacity: 0.075;
+}
+
 .panel-card.owner-panel {
   background:
     radial-gradient(640px 440px at 14% 12%, rgba(184, 221, 208, 0.16) 0%, transparent 65%),
     linear-gradient(155deg, #062422 0%, #0a3c37 58%, #06211f 100%);
   color: #ffffff;
+}
+
+.panel-card.owner-panel::before {
+  background: var(--site-mint);
+  opacity: 0.06;
 }
 
 .panel-head {
@@ -1117,6 +1326,7 @@ a.cap-card:hover {
 }
 
 .seg-switch {
+  position: relative;
   display: inline-flex;
   width: fit-content;
   margin-inline: auto;
@@ -1128,6 +1338,8 @@ a.cap-card:hover {
 }
 
 .seg-switch button {
+  position: relative;
+  z-index: 1;
   border: 0;
   background: transparent;
   color: var(--site-muted);
@@ -1138,12 +1350,18 @@ a.cap-card:hover {
   border-radius: 999px;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition: color 240ms ease;
 }
 
 .seg-switch button.on {
   background: var(--site-primary);
   color: #ffffff;
+}
+
+.seg-switch.has-thumb button.on,
+.fp-phone-box .seg-switch.has-thumb button.on,
+body.theme-owner .fp-phone-box .seg-switch.has-thumb button.on {
+  background: transparent;
 }
 
 .steps-three {
@@ -1267,6 +1485,9 @@ a.cap-card:hover {
    Section 12 & 13: Final CTA & Full Footer
    -------------------------------------------------------------------------- */
 .final-cta {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   border-radius: var(--site-radius);
   background:
     radial-gradient(600px 380px at 22% 10%, rgba(184, 221, 208, 0.2) 0%, transparent 65%),
@@ -1274,6 +1495,28 @@ a.cap-card:hover {
   color: #ffffff;
   text-align: center;
   padding: clamp(54px, 6.5vw, 84px) 24px;
+}
+
+.final-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--site-mint);
+  opacity: 0.06;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 168px 168px;
+  mask-size: 168px 168px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.final-cta > * {
+  position: relative;
+  z-index: 1;
 }
 
 .final-cta .en {
@@ -1307,9 +1550,37 @@ a.cap-card:hover {
 }
 
 .site-footer {
-  padding: 48px 0 44px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  margin-top: 12px;
+  padding: 52px 0 46px;
+  background: #e5efec;
+  border-top: 1px solid rgba(11, 110, 102, 0.14);
   color: var(--site-muted);
   font-size: var(--text-sm);
+}
+
+/* Clearly visible authentic PharmaShift app medical pattern matching the real app (opacity 0.14, 150px) */
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--site-primary);
+  opacity: 0.14;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 150px 150px;
+  mask-size: 150px 150px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.site-footer > .site-wrap {
+  position: relative;
+  z-index: 2;
 }
 
 .footer-grid {
@@ -1491,6 +1762,7 @@ body.theme-owner .fp-step-num { color: var(--owner-accent); }
 .fp-phone-box {
   position: sticky;
   top: 78px;
+  isolation: isolate;
   border-radius: var(--site-radius);
   background:
     radial-gradient(560px 380px at 50% 18%, rgba(184, 221, 208, 0.22) 0%, transparent 68%),
@@ -1500,6 +1772,28 @@ body.theme-owner .fp-step-num { color: var(--owner-accent); }
   flex-direction: column;
   align-items: center;
   gap: 10px;
+}
+
+.fp-phone-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--site-mint);
+  opacity: 0.06;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 160px 160px;
+  mask-size: 160px 160px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.fp-phone-box > * {
+  position: relative;
+  z-index: 1;
 }
 
 body.theme-owner .fp-phone-box {
@@ -1723,6 +2017,7 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
 .install-hero {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
   border-radius: var(--site-radius);
   background:
     radial-gradient(640px 420px at 18% 16%, rgba(184, 221, 208, 0.18) 0%, transparent 64%),
@@ -1735,6 +2030,28 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
   gap: 24px 40px;
   align-items: center;
   margin-bottom: 24px;
+}
+
+.install-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--site-mint);
+  opacity: 0.06;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 168px 168px;
+  mask-size: 168px 168px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.install-hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .install-hero h1 {
@@ -1778,19 +2095,20 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
   background: var(--site-bg);
   border: 1px solid var(--site-line);
   border-radius: 999px;
-  padding: 5px;
-  margin-bottom: 22px;
+  padding: 4px;
+  margin-bottom: 20px;
 }
 
 .install-seg-ind {
   position: absolute;
-  top: 5px;
-  bottom: 5px;
-  inset-inline-start: 5px;
-  width: calc(50% - 5px);
+  top: 4px;
+  bottom: 4px;
+  inset-inline-start: 4px;
+  width: calc(50% - 4px);
   border-radius: 999px;
   background: var(--site-primary);
-  transition: transform 320ms cubic-bezier(0.3, 0.9, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(11, 110, 102, 0.24);
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
   transform: translateX(calc(var(--i, 0) * -100%));
   pointer-events: none;
 }
@@ -1801,17 +2119,18 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
   border: 0;
   background: transparent;
   font-family: inherit;
-  font-size: 0.96rem;
+  font-size: 0.92rem;
   font-weight: 800;
   color: var(--site-muted);
-  padding: 11px 12px;
+  padding: 9px 12px;
   border-radius: 999px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
-  transition: color 220ms ease;
+  gap: 8px;
+  white-space: nowrap;
+  transition: color 240ms ease;
 }
 
 .install-seg button[aria-selected="true"] {
@@ -1819,14 +2138,12 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
 }
 
 .install-seg svg {
-  width: 19px;
-  height: 19px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  stroke: none;
   flex: none;
+  display: block;
 }
 
 .install-pane {
@@ -2147,6 +2464,9 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
 
 /* Feature Page Bottom Download CTA Banner */
 .fp-cta-bar {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   margin-top: 28px;
   border-radius: 28px;
   background:
@@ -2159,6 +2479,28 @@ body.theme-owner .fp-phone-box .seg-switch button.on {
   align-items: center;
   justify-content: space-between;
   gap: 16px 28px;
+}
+
+.fp-cta-bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--site-mint);
+  opacity: 0.06;
+  -webkit-mask-image: var(--site-app-pattern);
+  mask-image: var(--site-app-pattern);
+  -webkit-mask-size: 160px 160px;
+  mask-size: 160px 160px;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+}
+
+.fp-cta-bar > * {
+  position: relative;
+  z-index: 1;
 }
 
 .fp-cta-bar h2 {
@@ -2327,6 +2669,9 @@ html[data-capture="viewport"] .ps-vp {
     min-height: 0;
     padding: 20px 18px;
   }
+  .install-qr-box {
+    display: none;
+  }
   .iphone-rig,
   .tour-sticky .iphone-rig,
   .fp-phone-box .iphone-rig {
@@ -2370,6 +2715,7 @@ html[data-capture="viewport"] .ps-vp {
   .iphone-rig,
   .feature-track,
   .hero-interact-dot,
+  .seg-thumb,
   .reveal {
     animation: none !important;
     transition: none !important;
